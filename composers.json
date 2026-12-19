@@ -31133,5 +31133,162 @@
       "His music joins Latvian folk melody and sacred tradition with modernist techniques, often addressing nature, ecology and the suffering of Latvians under Soviet rule",
       "Became widely known abroad in the 1990s, as Latvia regained its independence, championed by performers such as Gidon Kremer and the Kronos Quartet"
     ]
+  },
+  {
+    "id": "kurtag",
+    "name": "György Kurtág",
+    "born": 1926,
+    "died": null,
+    "era": "Contemporary",
+    "portrait": "",
+    "wiki": "György Kurtág",
+    "birthPlace": {
+      "city": "Lugoj",
+      "country": "Romania",
+      "lat": 45.6886,
+      "lng": 21.9033
+    },
+    "locations": [
+      {
+        "city": "Lugoj",
+        "type": "birth",
+        "years": "1926",
+        "lat": 45.6886,
+        "lng": 21.9033
+      },
+      {
+        "city": "Timișoara",
+        "type": "lived",
+        "years": "1940s–1946",
+        "lat": 45.7489,
+        "lng": 21.2087
+      },
+      {
+        "city": "Budapest",
+        "type": "lived",
+        "years": "1946–1957",
+        "lat": 47.4979,
+        "lng": 19.0402
+      },
+      {
+        "city": "Paris",
+        "type": "lived",
+        "years": "1957–1958",
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      {
+        "city": "Budapest",
+        "type": "lived",
+        "years": "1958–present",
+        "lat": 47.4979,
+        "lng": 19.0402
+      }
+    ],
+    "relationships": [
+      {
+        "id": "ligeti",
+        "note": "Met Ligeti as a student in Budapest in the late 1940s; the two remained lifelong friends and the leading Hungarian composers of their generation."
+      },
+      {
+        "id": "bartok",
+        "note": "Calls Bartók's music his native language; Bartók's folk-rooted concision is a constant presence in his own miniatures."
+      },
+      {
+        "id": "webern",
+        "note": "Webern's aphoristic, compressed style was a key model for Kurtág's own fragmentary forms."
+      },
+      {
+        "id": "messiaen",
+        "note": "Studied in Paris in 1957–58, where he attended Messiaen's classes."
+      },
+      {
+        "id": "part",
+        "note": "Often grouped with Pärt and Górecki in discussions of 'holy minimalism', though his music is far more fragmentary and dense."
+      },
+      {
+        "id": "vasks",
+        "note": "Linked with Vasks through the 'holy minimalist' label."
+      }
+    ],
+    "lifeEvents": [
+      {
+        "year": 1926,
+        "event": "Born in Lugoj in the Banat, then part of Romania, on 19 February"
+      },
+      {
+        "year": 1937,
+        "event": "Hears Schubert's 'Unfinished' Symphony on the radio at age eleven"
+      },
+      {
+        "year": 1945,
+        "event": "Enters the Liszt Academy in Budapest, where he later meets and marries the pianist Márta"
+      },
+      {
+        "year": 1954,
+        "event": "His son György is born"
+      },
+      {
+        "year": 1957,
+        "event": "Spends a year in Paris, studying with Marianne Stein and hearing Messiaen and Milhaud"
+      },
+      {
+        "year": 1959,
+        "event": "Completes his String Quartet, Op. 1, which he regards as the start of his mature work"
+      },
+      {
+        "year": 1967,
+        "event": "Becomes professor of piano and chamber music at the Liszt Academy; he teaches there for over two decades"
+      },
+      {
+        "year": 1985,
+        "event": "Begins Kafka Fragments, Op. 24, for soprano and violin, finished in 1987"
+      },
+      {
+        "year": 2018,
+        "event": "His first opera, Fin de partie after Beckett's Endgame, premieres at La Scala in Milan"
+      },
+      {
+        "year": 2026,
+        "event": "Turns 100 on 19 February, with a Kurtág 100 festival in Budapest and the premiere of a new monodrama, Die Stechardin"
+      }
+    ],
+    "keyWorks": [
+      {
+        "title": "String Quartet, Op. 1",
+        "year": "1959",
+        "context": "His official starting point, written after his Paris year"
+      },
+      {
+        "title": "The Sayings of Péter Bornemisza",
+        "year": "1963–68",
+        "context": "Concerto for soprano and piano setting the sermons of a 16th-century Hungarian preacher"
+      },
+      {
+        "title": "Játékok (Games)",
+        "year": "1973–",
+        "context": "Ongoing cycle of short piano pieces for children and adults, mixing teaching pieces with tributes"
+      },
+      {
+        "title": "Kafka Fragments, Op. 24",
+        "year": "1985–87",
+        "context": "Forty short settings for soprano and violin, among the landmark works of late 20th-century music"
+      },
+      {
+        "title": "Stele, Op. 33",
+        "year": "1994",
+        "context": "Orchestral work, one of his rare large-scale pieces"
+      },
+      {
+        "title": "Fin de partie",
+        "year": "2018",
+        "context": "Opera after Beckett's Endgame, composed when he was in his nineties"
+      }
+    ],
+    "worldContext": [
+      "Born into a Hungarian-speaking family in the Banat, which passed to Romania after the First World War; he moved to Budapest after the Second World War",
+      "Developed his concentrated, fragmentary style in Communist Hungary, where he had little international exposure until the 1970s",
+      "Became widely known abroad from the 1980s, with festivals, residencies and tributes marking his later decades"
+    ]
   }
 ]
