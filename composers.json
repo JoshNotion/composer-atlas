@@ -30952,5 +30952,186 @@
       "Has also written film scores, including Youth, Wildlife and The Woodmans",
       "Still active: his oratorio The Wealth of Nations premiered in New York in March 2026"
     ]
+  },
+  {
+    "id": "vasks",
+    "name": "Pēteris Vasks",
+    "born": 1946,
+    "died": null,
+    "era": "Contemporary",
+    "portrait": "",
+    "wiki": "Pēteris Vasks",
+    "birthPlace": {
+      "city": "Aizpute",
+      "country": "Latvia",
+      "lat": 56.7186,
+      "lng": 21.6044
+    },
+    "locations": [
+      {
+        "city": "Aizpute",
+        "type": "birth",
+        "years": "1946",
+        "lat": 56.7186,
+        "lng": 21.6044
+      },
+      {
+        "city": "Riga",
+        "type": "lived",
+        "years": "1959–1964",
+        "lat": 56.9496,
+        "lng": 24.1052
+      },
+      {
+        "city": "Vilnius",
+        "type": "lived",
+        "years": "1964–1970",
+        "lat": 54.6872,
+        "lng": 25.2797
+      },
+      {
+        "city": "Riga",
+        "type": "lived",
+        "years": "1971–1985",
+        "lat": 56.9496,
+        "lng": 24.1052
+      },
+      {
+        "city": "Salacgrīva",
+        "type": "lived",
+        "years": "1985–1988",
+        "lat": 57.7536,
+        "lng": 24.3558
+      },
+      {
+        "city": "Jelgava",
+        "type": "lived",
+        "years": "1988–1989",
+        "lat": 56.65,
+        "lng": 23.7213
+      },
+      {
+        "city": "Riga",
+        "type": "lived",
+        "years": "1989–present",
+        "lat": 56.9496,
+        "lng": 24.1052
+      }
+    ],
+    "relationships": [
+      {
+        "id": "part",
+        "note": "Often grouped with Pärt, Górecki and Kurtág under the label 'holy minimalism': mournful folk- and chant-like melodies set against harsh, tense textures."
+      },
+      {
+        "id": "gorecki",
+        "note": "Linked with Górecki in the 'holy minimalist' circle of late-Soviet-era composers who turned to spiritual, contemplative music."
+      }
+    ],
+    "lifeEvents": [
+      {
+        "year": 1946,
+        "event": "Born in Aizpute, Latvia, the son of a well-known Baptist pastor"
+      },
+      {
+        "year": 1954,
+        "event": "Starts piano and violin lessons at the local music school and writes his first pieces"
+      },
+      {
+        "year": 1959,
+        "event": "Moves to Riga to study double bass at the Emīls Dārziņš Music School"
+      },
+      {
+        "year": 1964,
+        "event": "Goes to Vilnius to study double bass at the Lithuanian conservatory, graduating in 1970"
+      },
+      {
+        "year": 1971,
+        "event": "Joins the Latvian Radio Symphony Orchestra as a double bassist, after his military service in the Soviet Army"
+      },
+      {
+        "year": 1973,
+        "event": "Begins composition studies with Valentin Utkin at the Latvian Music Academy in Riga, finishing in 1978"
+      },
+      {
+        "year": 1985,
+        "event": "Leaves Riga to teach music in schools at Zvejniekciems and Salacgrīva, later in Jelgava"
+      },
+      {
+        "year": 1989,
+        "event": "Begins teaching composition at the Dārziņš school in Riga and makes his first trip to Western Europe"
+      },
+      {
+        "year": 1991,
+        "event": "Latvia restores its independence; he writes Symphony No. 1 'Voices' for strings the same year"
+      },
+      {
+        "year": 1996,
+        "event": "Receives the Herder Prize and the Baltic Assembly Prize and is main composer at the Stockholm New Music Festival"
+      },
+      {
+        "year": 1997,
+        "event": "His violin concerto Distant Light is premiered; it wins a Latvian Great Music Award"
+      },
+      {
+        "year": 2005,
+        "event": "Wins a Cannes Classical Award for recordings of Distant Light and the Second Symphony"
+      },
+      {
+        "year": 2025,
+        "event": "Receives the Grand Music Award of Latvia for lifetime achievement"
+      },
+      {
+        "year": 2026,
+        "event": "Turns eighty, with concerts in Riga, Liepāja and Cēsis marking the birthday"
+      }
+    ],
+    "keyWorks": [
+      {
+        "title": "Cantabile",
+        "year": "1979",
+        "context": "Early piece for string orchestra in the lyrical, folk-tinged voice that marks his music"
+      },
+      {
+        "title": "Musica dolorosa",
+        "year": "1983",
+        "context": "String-orchestra work from the 'Musica' series that includes Musica adventus, Musica appassionata and Musica serena"
+      },
+      {
+        "title": "Symphony No. 1 'Voices'",
+        "year": "1991",
+        "context": "Symphony for strings written as Latvia regained its independence"
+      },
+      {
+        "title": "Pater noster",
+        "year": "1991",
+        "context": "Unaccompanied choral setting of the Lord's Prayer, reworked in 2000 for choir and string orchestra"
+      },
+      {
+        "title": "Dona nobis pacem",
+        "year": "1996",
+        "context": "Choral prayer for peace with organ or string orchestra"
+      },
+      {
+        "title": "Distant Light",
+        "year": "1996–97",
+        "context": "Violin Concerto No. 1 (Tālā gaisma), with thick double stops, harmonics and dramatic climaxes"
+      },
+      {
+        "title": "String Quartet No. 4",
+        "year": "2000",
+        "context": "One of two quartets written for the Kronos Quartet"
+      },
+      {
+        "title": "Viatore",
+        "year": "2001",
+        "context": "Work for string orchestra, also arranged for organ"
+      }
+    ],
+    "worldContext": [
+      "Grew up under Soviet rule as the son of a Baptist pastor, a background that shaped both his faith-inflected music and his path into composition",
+      "His music joins Latvian folk melody and sacred tradition with modernist techniques, often addressing nature, ecology and the suffering of Latvians under Soviet rule",
+      "Became widely known abroad in the 1990s, as Latvia regained its independence, championed by performers such as Gidon Kremer and the Kronos Quartet"
+    ]
   }
 ]
