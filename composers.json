@@ -31290,5 +31290,131 @@
       "Developed his concentrated, fragmentary style in Communist Hungary, where he had little international exposure until the 1970s",
       "Became widely known abroad from the 1980s, with festivals, residencies and tributes marking his later decades"
     ]
+  },
+  {
+    "id": "snorri-hallgrimsson",
+    "name": "Snorri Hallgrímsson",
+    "born": 1989,
+    "died": null,
+    "era": "Contemporary",
+    "portrait": "",
+    "wiki": "Snorri Hallgrímsson",
+    "birthPlace": {
+      "city": "Reykjavík",
+      "country": "Iceland",
+      "lat": 64.1466,
+      "lng": -21.9426
+    },
+    "locations": [
+      {
+        "city": "Reykjavík",
+        "type": "birth",
+        "years": "1989",
+        "lat": 64.1466,
+        "lng": -21.9426
+      },
+      {
+        "city": "Boston (Berklee College of Music)",
+        "type": "lived",
+        "years": "studies",
+        "lat": 42.3601,
+        "lng": -71.0589
+      },
+      {
+        "city": "Reykjavík",
+        "type": "lived",
+        "years": "2016–present",
+        "lat": 64.1466,
+        "lng": -21.9426
+      }
+    ],
+    "relationships": [
+      {
+        "id": "arnalds",
+        "note": "Collaborated with Ólafur Arnalds on the BAFTA-winning score for the TV series Broadchurch; both are part of Iceland's contemporary neoclassical scene."
+      },
+      {
+        "id": "johannsson",
+        "note": "Follows Jóhann Jóhannsson in carrying Icelandic melancholy and electronics into film scoring and modern classical music."
+      },
+      {
+        "id": "richter",
+        "note": "Often placed alongside Richter and other post-classical composers who blend strings, piano and electronics."
+      },
+      {
+        "id": "sakamoto",
+        "note": "Listed with Sakamoto among the reference points for his atmospheric electronic neoclassical sound."
+      },
+      {
+        "id": "satie",
+        "note": "Reworked Satie's music, including a remix of Avant-dernières pensées, for Deutsche Grammophon's 'Fragments' project."
+      }
+    ],
+    "lifeEvents": [
+      {
+        "year": 1989,
+        "event": "Born in Reykjavík, Iceland"
+      },
+      {
+        "year": 2010,
+        "event": "Studies composition at the Iceland Academy of the Arts and at Berklee College of Music after starting out as a classical guitarist (approximate date)"
+      },
+      {
+        "year": 2016,
+        "event": "Returns to Iceland after living in Spain and Mexico"
+      },
+      {
+        "year": 2018,
+        "event": "Releases his debut solo album Orbit on Moderna Records"
+      },
+      {
+        "year": 2019,
+        "event": "His single I Know You'll Follow is nominated for Song of the Year at the Icelandic Music Awards"
+      },
+      {
+        "year": 2021,
+        "event": "Reworks Erik Satie's Avant-dernières pensées for Deutsche Grammophon"
+      },
+      {
+        "year": 2023,
+        "event": "Releases his second album I Am Weary, Don't Let Me Rest, which wins Production of the Year at the Icelandic Music Awards"
+      },
+      {
+        "year": 2026,
+        "event": "Releases Nowhere Sessions on Deutsche Grammophon, recorded in a family cabin in the Icelandic countryside"
+      }
+    ],
+    "keyWorks": [
+      {
+        "title": "Orbit",
+        "year": "2018",
+        "context": "Debut album tracing the experience of living in different places, with Icelandic melancholy and electronic undercurrents"
+      },
+      {
+        "title": "Chasing the Present",
+        "year": "2020",
+        "context": "Original score for the film of the same name"
+      },
+      {
+        "title": "Jaula",
+        "year": "2022",
+        "context": "Score for the Netflix film"
+      },
+      {
+        "title": "I Am Weary, Don't Let Me Rest",
+        "year": "2023",
+        "context": "Second album, nominated three times at the Icelandic Music Awards"
+      },
+      {
+        "title": "Nowhere Sessions",
+        "year": "2026",
+        "context": "Intimate album of rearranged and newly composed pieces released on Deutsche Grammophon"
+      }
+    ],
+    "worldContext": [
+      "Grew up in Iceland's strong choral tradition, part of a generation of Icelandic composers working between classical, film and electronic music",
+      "Part of the post-classical wave of the 2010s in which Icelandic artists such as Ólafur Arnalds became prominent through streaming and film and TV scoring",
+      "Works as a composer, producer and multi-instrumentalist, with credits on projects including The Chopin Project and Island Songs"
+    ]
   }
 ]
